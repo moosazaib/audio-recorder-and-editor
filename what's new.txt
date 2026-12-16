@@ -1,1 +1,4 @@
-bug fixes and stability improvements
+- Renamed "Add Sound Effect" button to "Add Audio" on the main screen.
+- Renamed "Sound Effect" option to "Audio from Phone Storage" in the clip replacement dialog.
+- Renamed the "Sound Effects" screen title to "Audios".
+- Added accessible duration text below each audio item in the saved audios list.
