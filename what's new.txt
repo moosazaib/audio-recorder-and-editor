@@ -1,4 +1,4 @@
-- Fixed seek controls so rewinding or forwarding while paused does not auto-play the audio.
-- Kept playback at the end position on completion with a Replay button instead of resetting to zero.
-- Disabled Rewind at the start and Forward at the end of playback.
-- Added a persistent Repeat toggle button that automatically replays finished playback when enabled.
+- Made the headset button replay from the beginning when playback finishes and Replay is shown.
+- Resumed playback automatically on rewind after natural completion, while keeping it paused if finished by seeking while paused.
+- Disabled headset playback controls while More Options or its dialogs are open.
+- Preserved the saved audios list scroll position when returning from playback.
