@@ -1,4 +1,4 @@
-- Renamed "Add Sound Effect" button to "Add Audio" on the main screen.
-- Renamed "Sound Effect" option to "Audio from Phone Storage" in the clip replacement dialog.
-- Renamed the "Sound Effects" screen title to "Audios".
-- Added accessible duration text below each audio item in the saved audios list.
+- Fixed seek controls so rewinding or forwarding while paused does not auto-play the audio.
+- Kept playback at the end position on completion with a Replay button instead of resetting to zero.
+- Disabled Rewind at the start and Forward at the end of playback.
+- Added a persistent Repeat toggle button that automatically replays finished playback when enabled.
