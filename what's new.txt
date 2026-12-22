@@ -1,4 +1,2 @@
-- Made the headset button replay from the beginning when playback finishes and Replay is shown.
-- Resumed playback automatically on rewind after natural completion, while keeping it paused if finished by seeking while paused.
-- Disabled headset playback controls while More Options or its dialogs are open.
-- Preserved the saved audios list scroll position when returning from playback.
+- Updated the Contact Us option in the More Options menu to open your email client instead of WhatsApp.
+- Added a new Open Audio Editor option in the More Options menu with a dedicated screen, where editing features are coming soon.
