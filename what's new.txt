@@ -1,4 +1,4 @@
-Audio Editor just leveled up in a big way with two powerhouse tools built for serious creators:
-
-• Merge Audios: Combine multiple audio files seamlessly with our multi-select picker, preview them with full playback controls (Play/Pause, 10s Rewind/Forward, Replay), and export pure 192kbps MP3 files with clean timestamps.
-• Mix Audios (Multi-Layer Studio): Start with a locked main track and stack as many audio layers as you want! Dial in exact Start From and End At times down to milliseconds on the main timeline, control both main and added audio volumes (0–100%), loop layers, preview exact ranges with Test, manage or edit layers inside Audios List, and duck background audio automatically only where speech happens with Smart Filtering.
+Fixed headset media button accidentally playing background audio inside Mix Audios sub-screens (Audios List, audio picker, and layer settings).
+Fixed Mix Audios playback restarting from the beginning after edits; playback now continues from where you left off.
+Upgraded the audio picker in Add Audio, Replace Clip (Audio from Phone Storage), and Add Background Sound with folder browsing and preview support.
+Added real-time download size in MB (downloaded and total size) during in-app updates.
