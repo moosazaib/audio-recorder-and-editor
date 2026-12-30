@@ -1,5 +1,3 @@
-- Added a loading dialog to show processing progress when saving a recording.
-- Added a Trim Audio feature in the Audio Editor with Trim, Delete, and Replace options.
-- Integrated the new trimmer into Mix Audio so extra audio layers can be trimmed before mixing into the main audio.
-- Streamlined clip replacement during paused recording: selecting a clip now opens the audio picker directly, with a Record Audio option placed right next to Browse.
-- Improved overall stability and performance.
+- Improved smart filtering / ducking so background music lowers more smoothly while you speak.
+- Sorted the Audio Mixer track list so newly added audio appears first for quicker editing.
+- Added a confirmation dialog when canceling a recording with a single clip longer than 10 seconds (previously shown only for multiple clips).
